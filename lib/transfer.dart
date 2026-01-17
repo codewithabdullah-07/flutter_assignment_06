@@ -93,19 +93,19 @@ class Transfer extends StatelessWidget {
                     _buildTransactionItem(
                       "AHJ",
                       "Yesterday - 19:12",
-                      "Rp 600.000",
+                      "Rs 600.000",
                       "assets/images/ahj.png",
                     ),
                     _buildTransactionItem(
                       "Abdullah",
                       "May 31, 2023 - 09:13",
-                      "Rp 200.000",
+                      "Rs 200.000",
                       "assets/images/Abdullah.png",
                     ),
                     _buildTransactionItem(
                       "Hammad",
                       "May 13, 2023 - 21:54",
-                      "Rp 745.000",
+                      "Rs 745.000",
                       "assets/images/hammad.png",
                     ),
                   ],
@@ -282,7 +282,7 @@ class _FriendsListScreenState extends State<FriendsListScreen> {
                       ),
                       decoration: const InputDecoration(
                         hintText: "0",
-                        prefixText: "Rp ",
+                        prefixText: "Rs ",
                         border: InputBorder.none,
                       ),
                     ),
@@ -341,7 +341,7 @@ class _FriendsListScreenState extends State<FriendsListScreen> {
             children: const [
               Text("Your Balance", style: TextStyle(color: Colors.white70)),
               Text(
-                "Rp 12,34,500.00",
+                "Rs 12,34,500.00",
                 style: TextStyle(
                   color: Colors.white,
                   fontSize: 20,
@@ -409,7 +409,7 @@ class TransferSuccessScreen extends StatelessWidget {
                         ),
                         const SizedBox(height: 25),
                         const Text(
-                          "Rp 200.000",
+                          "Rs 200.000",
                           style: TextStyle(
                             fontSize: 32,
                             fontWeight: FontWeight.bold,
@@ -446,14 +446,14 @@ class TransferSuccessScreen extends StatelessWidget {
                           ),
                         ),
                         const SizedBox(height: 15),
-                        _buildDetailRow("Payment", "Rp 200.000"),
+                        _buildDetailRow("Payment", "Rs 200.000"),
                         _buildDetailRow("Date", "June 12, 2023"),
                         _buildDetailRow("Time", "20:32"),
                         _buildDetailRow(
                           "Reference Number",
                           "Q0IU-0012-ADFE-2234",
                         ),
-                        _buildDetailRow("Fee", "Rp 0"),
+                        _buildDetailRow("Fee", "Rs 0"),
                         const Divider(height: 40),
                         Row(
                           mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -466,7 +466,7 @@ class TransferSuccessScreen extends StatelessWidget {
                               ),
                             ),
                             Text(
-                              "Rp 200.000",
+                              "Rs 200.000",
                               style: TextStyle(
                                 fontWeight: FontWeight.bold,
                                 fontSize: 18,

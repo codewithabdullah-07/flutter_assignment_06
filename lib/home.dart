@@ -199,9 +199,9 @@ class Home extends StatelessWidget {
                     child: ListView(
                       padding: EdgeInsets.zero,
                       children: [
-                        _transactionItem(Icons.swap_horiz, "Transfer", "Yesterday · 19:12", "-Rp 600.000", true),
-                        _transactionItem(Icons.account_balance_wallet, "Top Up", "May 29, 2023 · 19:12", "+Rp 260.000", false),
-                        _transactionItem(Icons.wifi, "Internet", "May 16, 2023 · 17:34", "-Rp 350.000", true),
+                        _transactionItem(Icons.swap_horiz, "Transfer", "Yesterday · 19:12", "-Rs 600.000", true),
+                        _transactionItem(Icons.account_balance_wallet, "Top Up", "May 29, 2023 · 19:12", "+Rs 260.000", false),
+                        _transactionItem(Icons.wifi, "Internet", "May 16, 2023 · 17:34", "-Rs 350.000", true),
                       ],
                     ),
                   ),
